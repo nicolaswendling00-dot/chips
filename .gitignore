@@ -1,0 +1,5 @@
+node_modules
+dist
+outils/cache
+outils/*.log
+.taste-skill
