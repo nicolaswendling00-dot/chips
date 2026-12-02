@@ -16,7 +16,7 @@ Le site est statique (GitHub Pages). Les joueurs d'un salon se parlent par deux 
 
 ## La base de questions
 
-`outils/recolte.mjs` interroge Wikidata et mesure la notoriété avec les consultations de Wikipédia en français. `outils/listes*.txt` contient les listes écrites à la main : une ligne par niveau de rareté, `=` sépare les autres noms acceptés. `outils/corrections.json` retire ou ajoute des réponses. `outils/construire.mjs` assemble `public/data` (il lui faut les variables `LEXIQUE` et `PRENOMS`, chemins de Lexique383.tsv et du fichier national des prénoms de l'INSEE).
+`outils/recolte.mjs` interroge Wikidata et mesure la notoriété avec les consultations de Wikipédia en français. `outils/listes*.txt` contient les listes écrites à la main : une ligne par niveau de rareté, `=` sépare les autres noms acceptés. `outils/descriptions.mjs` vérifie le métier de chaque personne. `outils/complements.txt` ajoute les réponses évidentes absentes de Wikidata. `outils/corrections.json` retire ou ajoute des réponses. `outils/construire.mjs` assemble `public/data` (il lui faut les variables `LEXIQUE` et `PRENOMS`, chemins de Lexique383.tsv et du fichier national des prénoms de l'INSEE).
 
 ## Sources
 

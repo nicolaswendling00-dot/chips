@@ -1,5 +1,8 @@
 // Récolte Wikidata + consultations de Wikipédia en français. Tout est mis en cache, on peut relancer.
 import fs from 'node:fs'
+import zlib from 'node:zlib'
+import readline from 'node:readline'
+import { Readable } from 'node:stream'
 import L from './wikidata.mjs'
 const dir = new URL('./cache/', import.meta.url)
 fs.mkdirSync(dir, { recursive: true })
@@ -18,9 +21,6 @@ async function get(u, o = {}) {
 }
 const form = { 'Content-Type': 'application/x-www-form-urlencoded' }
 const sparql = q => get('https://query.wikidata.org/sparql?format=json', { method: 'POST', headers: form, body: 'query=' + encodeURIComponent(q) }).then(j => j.results.bindings)
-const vf = new URL('vues.json', dir)
-const vus = new Map(fs.existsSync(vf) ? Object.entries(JSON.parse(fs.readFileSync(vf))) : [])
-const garder = () => fs.writeFileSync(vf, JSON.stringify(Object.fromEntries(vus)))
 const rang = {}, file = L.map(([id, , , where, min]) => { rang[id] = (rang[id] || 0) + 1; return [id, where, min, new URL(`${id}.${rang[id]}.json`, dir)] }).filter(x => !fs.existsSync(x[3]))
 async function moissonneur() { for (let x; (x = file.shift());) {
   const [id, where, min, f] = x
@@ -39,28 +39,23 @@ async function moissonneur() { for (let x; (x = file.shift());) {
   await dodo(300)
 } }
 await Promise.all([1, 2, 3, 4].map(moissonneur))
-// Notoriété : médiane quotidienne des consultations sur 60 jours
-const titres = [...new Set(fs.readdirSync(dir).filter(f => /\.\d\.json$/.test(f)).flatMap(f => JSON.parse(fs.readFileSync(new URL(f, dir))).map(e => e.t)))].filter(t => !vus.has(t))
-console.log('titres à peser', titres.length)
-let fait = 0
-async function ouvrier() {
-  while (titres.length) {
-    const lot = titres.splice(0, 50), som = {}
-    let c = {}
-    try {
-      for (let g = 0; g < 40; g++) {
-        const p = new URLSearchParams({ action: 'query', prop: 'pageviews', pvipdays: '60', titles: lot.join('|'), format: 'json', formatversion: '2', ...c })
-        const j = await get('https://fr.wikipedia.org/w/api.php', { method: 'POST', headers: form, body: p.toString() })
-        for (const x of j.query?.pages || []) if (x.pageviews) { const v = Object.values(x.pageviews).filter(y => y != null).sort((a, b) => a - b); if (v.length) som[x.title] = v[v.length >> 1] }
-        if (!j.continue) break
-        c = j.continue
-      }
-    } catch (e) { console.log('!', e.message) }
-    for (const t of lot) if (som[t] != null) vus.set(t, som[t])
-    fait += 50
-    if (fait % 1000 === 0) { console.log(fait); garder() }
-  }
+// Notoriété : lectures de Wikipédia en français, sur quelques heures réparties dans un mois.
+const titres = new Set(fs.readdirSync(dir).filter(f => /\.\d\.json$/.test(f)).flatMap(f => JSON.parse(fs.readFileSync(new URL(f, dir))).map(e => e.t.replace(/ /g, "_"))))
+console.log("titres à peser", titres.size)
+const MOIS = process.env.MOIS || "2026-11", cumul = new Map(), vus = {}
+for (const [j, h] of [["03", "19"], ["05", "12"], ["08", "15"], ["10", "20"], ["12", "18"], ["14", "21"], ["16", "14"], ["19", "19"], ["21", "16"], ["23", "20"], ["26", "18"], ["28", "15"]]) {
+  try {
+    const r = await fetch(`https://dumps.wikimedia.org/other/pageviews/${MOIS.slice(0, 4)}/${MOIS}/pageviews-${MOIS.replace("-", "")}${j}-${h}0000.gz`, { headers: { "User-Agent": "quiz-data-builder/1.0" } })
+    if (!r.ok) throw Error(r.status)
+    for await (const l of readline.createInterface({ input: Readable.fromWeb(r.body).pipe(zlib.createGunzip()) })) {
+      if (!l.startsWith("fr ") && !l.startsWith("fr.m ")) continue
+      const c = l.split(" ")
+      if (titres.has(c[1])) { const t = c[1], m = cumul.get(t) ?? {}; m[j] = (m[j] || 0) + +c[2]; cumul.set(t, m) }
+    }
+    console.log("heure lue", j, h, cumul.size)
+  } catch (e) { console.log("!!", j, h, e.message) }
 }
-await Promise.all([1, 2, 3, 4].map(ouvrier))
-garder()
-console.log('fini', vus.size)
+// la plus forte heure est ignorée : un sujet d'actualité ne devient pas célèbre pour autant
+for (const [t, m] of cumul) { const v = Object.values(m); vus[t.replace(/_/g, " ")] = v.reduce((a, b) => a + b, 0) - (v.length > 2 ? Math.max(...v) : 0) }
+fs.writeFileSync(new URL("vues.json", dir), JSON.stringify(vus))
+console.log("fini", cumul.size)

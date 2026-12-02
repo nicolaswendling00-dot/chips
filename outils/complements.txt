@@ -1,0 +1,120 @@
+# Réponses évidentes absentes de Wikidata. @question, puis une ligne par niveau (1 à 5). Prioritaire sur la récolte.
+@pays
+États-Unis=usa=amérique, Royaume-Uni=angleterre=grande-bretagne=uk, Chine
+Pays-Bas=hollande, Danemark, Corée du Sud=corée, Tchéquie=république tchèque, Australie
+Birmanie=myanmar, Eswatini=swaziland, Macédoine du Nord=macédoine, Congo=congo-brazzaville, Vatican, Émirats arabes unis=émirats=eau
+@pays-europe
+Royaume-Uni=angleterre=grande-bretagne
+Pays-Bas=hollande, Danemark, Tchéquie=république tchèque
+Macédoine du Nord=macédoine, Vatican, Bosnie-Herzégovine=bosnie
+@pays-ue
+
+Pays-Bas=hollande, Danemark
+Tchéquie=république tchèque
+@pays-afrique
+
+Côte d'Ivoire, Congo=congo-brazzaville, République démocratique du Congo=rdc=congo-kinshasa
+@departements
+Paris=75, Nord
+Rhône, Moselle, Bas-Rhin, Haut-Rhin
+Martinique, Guadeloupe, Guyane, Mayotte, La Réunion, Haute-Corse, Corse-du-Sud
+@villes-france
+Paris, Lyon, Marseille, Lille
+Nice, Reims, Dijon, Grenoble, Saint-Étienne=sainté
+@villes-belgique
+Bruxelles=ville de bruxelles
+@iles
+Corse, Madagascar, La Réunion=réunion, Martinique, Guadeloupe, Sicile
+Île de Ré=ré, Cuba, Islande, Sardaigne, Maurice=île maurice, Oléron, Ibiza, Malte, Jamaïque, Bali
+Noirmoutier, Belle-Île=belle-île-en-mer, Ouessant, Groix, Île d'Yeu=yeu, Porquerolles, Mayotte, Haïti, Chypre, Sri Lanka, Taïwan, Majorque, Santorin, Mykonos, Zanzibar, Hawaï, Tahiti, Bora-Bora, Nouvelle-Calédonie, Honshu, Île d'Elbe=elbe, Capri, Corfou, Rhodes, Manhattan, Tasmanie, Groenland, Japon, Seychelles, Maldives
+Minorque, Formentera, Aix, Bréhat, Sein, Molène, Hoëdic, Houat, Levant=île du levant, Port-Cros, Saint-Barthélemy=saint-barth, Saint-Pierre, Miquelon, Wallis, Futuna, Moorea, Jersey, Guernesey, Man, Skye, Gotland, Lanzarote, Fuerteventura, Ténérife, Gomera, Madère, Barbade, Dominique, Porto Rico, Hokkaidō, Okinawa, Singapour, Sumatra
+@lacs
+Lac Léman=léman=lac de genève, Lac d'Annecy=annecy
+Lac du Bourget=bourget, Lac Titicaca, Lac Victoria, Lac Tchad, Lac Michigan, Lac Supérieur, Loch Ness
+Lac Érié, Lac Ontario, Lac Huron, Lac de Gérardmer=gérardmer, Lac de Serre-Ponçon=serre-ponçon, Lac de Sainte-Croix=sainte-croix, Lac de Côme, Lac de Garde, Lac Majeur, Lac de Constance, Mer d'Aral, Lac Balaton, Lac Salé=grand lac salé, Mer Morte
+Lac d'Aiguebelette=aiguebelette, Lac de Vassivière=vassivière, Lac du Der=der, Lac Pavin, Lac de Paladru, Lac de Guerlédan, Lac de Neuchâtel, Lac de Lugano, Lac de Zurich, Lac Nasser, Lac Malawi, Étang de Berre, Lac Tahoe, Lac Vert, Lac Blanc
+@mers
+Mer Méditerranée=méditerranée, Manche=mer de la manche
+Mer Rouge, Mer Noire, Mer Baltique, Mer Morte
+@capitales
+Washington=washington dc
+Kiev=kyiv
+@voitures
+Renault, Peugeot, Citroën, Mercedes=mercedes-benz, BMW=groupe bmw, Audi
+Tesla, Fiat, Opel, Nissan, Porsche, Ferrari, Dacia, Ford, Kia, Hyundai, Seat, Mini, Lamborghini
+Bugatti, Jaguar, Land Rover=range rover, Jeep, Volvo, Alfa Romeo, Bentley, Rolls-Royce, Maserati, Aston Martin, Lexus, Mazda, Suzuki, Honda, Mitsubishi, Smart, DS, Alpine, Chevrolet, Subaru
+Cadillac, Dodge, Chrysler, Buick, Lancia, Saab, Rover, MG, Simca, Lotus, McLaren, Infiniti, Daewoo, Lada, Pontiac, Hummer, GMC, Lincoln, Polestar
+Panhard, Talbot, Matra, Trabant, Triumph, Morgan, Koenigsegg, Pagani, Venturi, Aixam, Ligier, Abarth, De Dion-Bouton, Delahaye, Hotchkiss, Facel Vega, DeLorean
+@fromages
+Chèvre=fromage de chèvre=bûche de chèvre, Gruyère, Parmesan=parmigiano reggiano
+Feta, Cheddar, Gouda, Babybel, Kiri, Boursin, Saint-Nectaire, Bleu, Fourme d'Ambert=fourme, Tomme
+Cancoillotte, Brillat-Savarin, Chaource, Burrata, Halloumi, Philadelphia, Leerdammer, Caprice des dieux, Saint-Marcellin, Saint-Félicien
+@pates
+Spaghetti, Coquillettes, Macaroni, Lasagnes=lasagne, Ravioli, Tagliatelles=tagliatelle
+Penne, Farfalle=papillons, Fusilli, Vermicelles=vermicelle, Gnocchis=gnocchi, Nouilles, Cannelloni, Linguine, Alphabet, Rigatoni
+Cappelletti, Conchiglie, Tortellini, Pappardelle, Orzo, Crozets, Torti=torsades, Cheveux d'ange, Fettuccine, Orecchiette
+@cocktails
+Mojito, Piña colada, Sex on the Beach
+Cuba libre, Cosmopolitan, Kir, Gin tonic, Ti-punch, Planteur, Moscow mule, Spritz
+Tequila sunrise, Blue Lagoon, Mimosa, Margarita, Daïquiri, Pisco sour, Porn star martini, Long Island=long island iced tea
+@jeux-video
+Grand Theft Auto V=gta=gta 5=gta v=grand theft auto, Super Mario Bros.=mario=super mario, Minecraft, Fortnite, FIFA=fc 25=ea sports fc, Call of Duty=cod
+The Legend of Zelda=zelda, Pokémon=pokémon rouge=pokémon rouge et bleu, Les Sims=sims, Tetris, Pac-Man, Sonic=sonic the hedgehog, Mario Kart, League of Legends=lol, Among Us, Candy Crush, Overwatch, Animal Crossing, Pong, Valorant, Counter-Strike=csgo=cs go=cs2, Assassin's Creed, Roblox
+Resident Evil, Final Fantasy, Red Dead Redemption=rdr, The Witcher, The Last of Us, God of War, Crash Bandicoot, Tomb Raider, Street Fighter, Mortal Kombat, Tekken, World of Warcraft=wow, Rocket League, Splatoon, Donkey Kong, Rayman, Doom, Space Invaders, Super Smash Bros.=smash bros, Uncharted, Far Cry, Elden Ring, Cyberpunk 2077, Skyrim=the elder scrolls v, Wii Sports, Just Dance, Guitar Hero, Guitar Hero, Pes=pro evolution soccer, Gran Turismo, Need for Speed, Subway Surfers, Clash of Clans, Clash Royale, Brawl Stars, Stardew Valley, Apex Legends, Baldur's Gate, Hollow Knight, Cuphead, Celeste, Undertale
+@disney
+Le Roi lion, Blanche-Neige et les Sept Nains=blanche-neige, Cendrillon, La Reine des neiges, Aladdin=aladin, La Petite Sirène, Bambi
+Pinocchio, Dumbo, Peter Pan, Alice au pays des merveilles, La Belle au bois dormant, Les 101 Dalmatiens=101 dalmatiens, Le Livre de la jungle, Les Aristochats, Tarzan, Mulan, Pocahontas, Hercule, La Belle et la Bête, Raiponce, Vaiana=vaiana la légende du bout du monde, Lilo et Stitch
+Robin des Bois, Merlin l'Enchanteur, Rox et Rouky, Basil détective privé, Les Aventures de Bernard et Bianca=bernard et bianca, Kuzco=kuzco l'empereur mégalo, Frère des ours, La Princesse et la Grenouille, Les Mondes de Ralph=ralph, Les Nouveaux Héros, Zootopie, Encanto=encanto la fantastique famille madrigal, Wish=wish asha et la bonne étoile, Bernard et Bianca au pays des kangourous, La Planète au trésor, Atlantide=atlantide l'empire perdu, Dinosaure, Fantasia, Volt=volt star malgré lui, Chicken Little
+Taram et le Chaudron magique, Bienvenue chez les Robinson, La ferme se rebelle, Les Trois Caballeros, Mélodie Cocktail, Coquin de printemps, La Boîte à musique, Le Crapaud et le Maître d'école, Raya et le Dernier Dragon=raya, Avalonia
+@films
+Titanic, Star Wars=la guerre des étoiles, Harry Potter=harry potter à l'école des sorciers, Avatar, Forrest Gump
+Le Seigneur des anneaux, Matrix, Jurassic Park, Retour vers le futur, Indiana Jones=les aventuriers de l'arche perdue, Rocky, Terminator, Alien, E.T.=e.t. l'extra-terrestre, Le Parrain, Pulp Fiction, Hunger Games, Twilight, Batman, Spider-Man, Avengers, Pirates des Caraïbes, Inception, Les Dents de la mer, Le Roi lion, Joker, Barbie
+Mission impossible, Gladiator, Rambo, Scream, Ça, Shining, Fast and Furious, Transformers, Grease, Dirty Dancing, Pretty Woman, Ghost, Maman j'ai raté l'avion, Men in Black, Shrek, Toy Story, Iron Man, Superman, Psychose, King Kong, Le Magicien d'Oz, Casablanca
+@series-us
+Friends, Game of Thrones, Breaking Bad, Stranger Things, The Walking Dead=walking dead, Les Simpson
+Grey's Anatomy, The Big Bang Theory, How I Met Your Mother, Desperate Housewives, Prison Break, Lost, Dr House=dr. house=house, Les Experts, Dexter, Wednesday=mercredi, Squid Game, Malcolm, Alerte à Malibu, Beverly Hills=beverly hills 90210, Charmed, Buffy contre les vampires=buffy, The Office, Gossip Girl, Vampire Diaries=the vampire diaries, Urgences, 24 heures chrono, X-Files
+@maladies
+Cancer, Grippe, Covid-19=covid=coronavirus, Diabète, Sida=syndrome d'immunodéficience acquise=vih, Rhume, Alzheimer=maladie d'alzheimer
+Varicelle, Rougeole, Angine, Gastro=gastro-entérite, Parkinson=maladie de parkinson, Asthme, Otite, Bronchite, Sclérose en plaques, Dépression, Oreillons, Rubéole, Tuberculose, Pneumonie, Mucoviscidose, Peste, Choléra, Paludisme=malaria, Ebola, Leucémie, AVC, Hépatite, Méningite
+Eczéma, Psoriasis, Épilepsie, Tétanos, Rage, Lèpre, Variole, Scarlatine, Coqueluche, Lyme=maladie de lyme, Crohn=maladie de crohn, Endométriose, Arthrose, Migraine, Zona, Herpès, Syphilis, Myopathie, Schizophrénie, Appendicite, Gale, Chikungunya, Dengue, Acné, Anorexie, Conjonctivite, Cystite, Anémie, Bronchiolite, Trisomie 21=trisomie
+@chaines
+TF1, France 2, M6, Canal+=canal plus, France 3
+Arte, France 5, W9, TMC, NRJ 12, BFM TV=bfm, CNews, C8, Gulli, TFX, France 4, 6ter, LCI, RTL9, franceinfo, RMC Découverte, beIN Sports, Cstar=cstar, Chérie 25, L'Équipe=la chaîne l'équipe
+RMC Story, TF1 Séries Films, MTV, Canal J, Disney Channel, Eurosport, Teva=téva, Paris Première, AB1, Game One, 13e rue=13ème rue, Série Club, TV5 Monde=tv5, LCP=la chaîne parlementaire, Nickelodeon, Boomerang, Cartoon Network, Planète+, Histoire TV, Ushuaïa TV, Comédie+, OCS, Ciné+, J-One, Mangas, Tiji, Piwi+, Télétoon+, NoLife, M6 Music, MCM, Trace Urban, Mezzo, KTO, La Cinq, D8, Direct 8, NT1, France Ô, i-Télé
+@sports
+Football=foot, Basket=basket-ball, Tennis, Rugby=rugby à xv, Natation=natation sportive, Handball=hand, Judo
+Volley=volley-ball, Danse, Équitation, Boxe, Golf, Gymnastique=gym, Athlétisme, Escrime, Ski=ski alpin, Vélo=cyclisme, Karaté, Badminton, Ping-pong=tennis de table, Course à pied=course, Surf, Baseball, Escalade, Hockey=hockey sur glace, Musculation, Formule 1=f1
+Padel, Squash, Tir à l'arc, Aviron, Plongée, Plongeon, Water-polo, Patinage=patinage artistique, Snowboard, Biathlon, Triathlon, Marathon, Pétanque, Skateboard=skate, Yoga, Crossfit, Haltérophilie, Lutte, Voile, Kayak=canoë-kayak, Football américain, Cricket, Randonnée, Marche, Parapente, Parachutisme, VTT=vélo tout terrain, BMX, Pickleball, MMA, Taekwondo, Moto=motocross, Rallye, Bowling, Billard, Roller, Trampoline, Curling, Bobsleigh, Luge
+@mangas
+One Piece, Naruto, Dragon Ball=dragon ball z=dbz, L'Attaque des Titans=attaque des titans=snk
+Death Note, Fairy Tail, Bleach, My Hero Academia=mha, Demon Slayer=kimetsu no yaiba, Jujutsu Kaisen, Fullmetal Alchemist, One Punch Man, Pokémon, Yu-Gi-Oh=yu-gi-oh!, Captain Tsubasa=olive et tom, Nicky Larson=city hunter, Détective Conan, Tokyo Ghoul, Hunter x Hunter, Les Chevaliers du zodiaque=saint seiya, Sailor Moon, Akira, GTO=great teacher onizuka, Haikyū=haikyu, Chainsaw Man, Spy x Family, Assassination Classroom, The Promised Neverland, Black Butler, Dr Stone, Fruits Basket, Nana
+@rappeurs-fr
+Jul, Booba, Soprano, Orelsan, Ninho, Nekfeu, Gims=maître gims, SCH, Aya Nakamura
+IAM, PNL, Rohff, La Fouine, Diam's, MC Solaar, Damso, Gazo, Lomepal, Bigflo et Oli, Kaaris, Vald, Black M, Sexion d'Assaut, NTM=suprême ntm, Niska, PLK, Soolking, Doc Gynéco, Akhenaton, JoeyStarr, Alonzo, Naps, Werenoi, Tiakola, Lacrim, Sinik, Kery James, Youssoupha, Médine, Oxmo Puccino, Josman, Laylow, Hamza, Rim'K, 113, Psy 4 de la Rime, Lorenzo, Columbine, Alkpote, Freeze Corleone, Dinos, Zola, Koba LaD, Maes, Timal, Leto, Guizmo, 1995, L'Entourage, Fonky Family, Assassin, Ministère A.M.E.R., Tandem, Sniper, Keny Arkana, Casey, Chilla, Shay, Le Juiice, Davodka, Georgio, Rilès, Eddy de Pretto, Heuss l'Enfoiré=heuss, Moha La Squale, Sofiane=fianso, Jok'Air, MHD, Dadju, Franglish, Tayc, Théodora
+@langues
+Chinois=mandarin=langues chinoises, Français, Anglais, Espagnol
+Néerlandais=hollandais, Grec, Suédois, Coréen, Hébreu, Turc, Polonais
+@chiens
+Labrador=labrador retriever, Caniche, Chihuahua, Husky=husky de sibérie=husky sibérien, Bouledogue=bouledogue français
+Yorkshire=yorkshire terrier, Dalmatien, Teckel, Pitbull=pit bull, Rottweiler, Doberman, Carlin, Beagle, Boxer, Saint-Bernard, Cocker, Épagneul, Lévrier, Jack Russell=jack russell terrier
+@metro-paris
+Châtelet=châtelet les halles, Gare du Nord, Bastille, Montparnasse=montparnasse bienvenüe, République
+@nba
+Lakers de Los Angeles=lakers, Bulls de Chicago=bulls, Celtics de Boston=celtics
+Warriors de Golden State=warriors, Heat de Miami=heat, Spurs de San Antonio=spurs, Knicks de New York=knicks
+Clippers de Los Angeles=clippers, Nets de Brooklyn=nets, Mavericks de Dallas=mavericks=mavs
+@clubs-fr
+PSG=paris saint-germain football club=paris saint-germain=paris sg, OM=olympique de marseille=marseille, OL=olympique lyonnais=lyon, Lens=racing club de lens, LOSC=losc lille=lille, Monaco=as monaco football club=as monaco
+Rennes=stade rennais football club=stade rennais, Nice=ogc nice=ogc nice côte d'azur, Nantes=fc nantes=football club de nantes, Saint-Étienne=as saint-étienne=association sportive de saint-étienne=asse, Bordeaux=girondins de bordeaux=football club des girondins de bordeaux, Strasbourg=rc strasbourg=racing club de strasbourg alsace=racing club de strasbourg, Toulouse=toulouse fc=toulouse football club, Montpellier=montpellier hsc=montpellier hérault sport club, Brest=stade brestois=stade brestois 29, Metz=fc metz=football club de metz, Reims=stade de reims, Auxerre=aj auxerre=association de la jeunesse auxerroise
+@clubs-anglais
+Manchester United=manchester united football club, Manchester City=manchester city football club, Liverpool=liverpool football club, Chelsea=chelsea football club, Arsenal=arsenal football club
+Tottenham=tottenham hotspur football club=spurs, Newcastle=newcastle united football club, Leicester=leicester city football club, Everton=everton football club, Aston Villa=aston villa football club, West Ham=west ham united football club
+@clubs-italiens
+Juventus=juventus football club=juve=juventus turin, AC Milan=associazione calcio milan=milan ac=milan, Inter Milan=fc internazionale milano=inter, Naples=società sportiva calcio napoli=napoli, AS Rome=associazione sportiva roma=rome=as roma
+Lazio=società sportiva lazio=lazio rome, Fiorentina=acf fiorentina, Atalanta=atalanta bergame=atalanta bergamasca calcio, Torino
+@clubs-espagnols
+Real Madrid=real madrid club de fútbol=real, Barcelone=fc barcelone=barça, Atlético Madrid=club atlético de madrid=atletico
+Séville=fc séville=sevilla fútbol club, Valence=valencia club de fútbol=valencia, Villarreal, Betis=real betis balompié, Athletic Bilbao=athletic club=bilbao, Real Sociedad=real sociedad de fútbol
+@clubs-allemands
+Bayern Munich=bayern, Borussia Dortmund=dortmund
+Leverkusen=bayer 04 leverkusen=bayer leverkusen, Leipzig=rb leipzig, Schalke=fc schalke 04, Francfort=eintracht francfort

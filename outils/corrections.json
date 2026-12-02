@@ -1,1 +1,188 @@
-{"ecarter":[],"enlever":{},"ajouter":{}}
+{
+ "ecarter": [
+  "marvel",
+  "instruments",
+  "kpop"
+ ],
+ "metiers": {
+  "acteurs-fr": "acteur",
+  "actrices-fr": "actrice",
+  "acteurs-us": "acteur",
+  "actrices-us": "actrice",
+  "acteurs-uk": "acteur|actrice",
+  "chanteurs-fr": "chanteu|auteur-compositeur|rappeur|interprète",
+  "chanteuses-fr": "chanteu|autrice-compositrice|rappeuse|auteure-compositrice|interprète",
+  "rappeurs-fr": "rapp|slam",
+  "rappeurs-us": "rapp",
+  "chanteurs-us": "chant|compositeur|compositrice|rapp|interprète",
+  "chanteurs-belges": "chant|rapp|compositeur|compositrice|interprète",
+  "chanteurs-canada": "chant|rapp|compositeur|compositrice|interprète",
+  "humoristes": "humorist|comique|fantaisiste",
+  "realisateurs-fr": "réalisat|cinéaste|metteu",
+  "realisateurs": "réalisat|cinéaste|metteu",
+  "ecrivains-fr": "écriv|romanc|poète|poétesse|autrice|auteur|dramaturge|homme de lettres|femme de lettres|essayiste|philosophe",
+  "poetes": "poète|poétesse",
+  "peintres": "peint|artiste",
+  "sculpteurs": "sculpt|artiste",
+  "architectes": "archite",
+  "photographes": "photogr",
+  "compositeurs": "composit",
+  "philosophes": "philosoph|penseur|théologien",
+  "mathematiciens": "mathémat|géomètre|logicien|statisticien",
+  "physiciens": "physic|scientif|savant",
+  "chimistes": "chimi",
+  "astronomes": "astronom|astrophys|savant",
+  "astronautes": "astronaute|cosmonaute|spationaute",
+  "footballeurs-fr": "footballeur",
+  "footballeurs": "footballeur",
+  "footballeuses": "footballeuse|joueuse",
+  "tennis": "tennis",
+  "f1": "pilote",
+  "cyclistes": "cycl|coureu|vététiste",
+  "rugbymen": "rugby",
+  "basketteurs": "basket",
+  "judokas": "judo",
+  "nageurs": "nage",
+  "athletes": "athlète|sprint|coureu|saut|lance|perch|maratho|décathl|heptathl|hurdl",
+  "handballeurs": "handball",
+  "biathletes": "biathl",
+  "boxeurs": "box",
+  "echecs": "échecs|échiquéen",
+  "politiques-fr": "politi|ministre|président|député|maire",
+  "couturiers": "coutur|mode|styliste|créat",
+  "cuisiniers": "cuisin|chef|gastronom|pâtissier",
+  "youtubeurs": "youtub|vidéast|influenc|internet|web",
+  "animateurs": "animat|présentat|journalist",
+  "explorateurs": "explor|navigat|voyageur|aventur|alpinist",
+  "mangakas": "mangaka|manga|dessinat",
+  "dj": "dj|disc|platin|producteur|électro"
+ },
+ "enlever": {
+  "stades": [
+   "Colisée"
+  ],
+  "maladies": [
+   "Sécrétion vaginale"
+  ],
+  "consoles": [
+   "Famiclone"
+  ],
+  "pates": [
+   "Samoussa"
+  ],
+  "pays-ue": [
+   "Royaume-Uni"
+  ],
+  "astronautes": [
+   "Laïka",
+   "Wonder Woman"
+  ],
+  "nobel-physique": [
+   "Sheldon Cooper"
+  ],
+  "cyclistes": [
+   "Thylacine"
+  ],
+  "langues": [
+   "Python",
+   "R",
+   "C",
+   "Java"
+  ],
+  "chaines": [
+   "Cat's Eyes"
+  ],
+  "monnaies": [
+   "Binance"
+  ],
+  "rugbymen": [],
+  "voitures": [
+   "Stellantis",
+   "Renault Group"
+  ],
+  "jeux-cartes": [
+   "Magic : L'Assemblée"
+  ],
+  "pays-europe": [
+   "Kazakhstan"
+  ],
+  "capitales": [
+   "Lobamba",
+   "Jérusalem-Est"
+  ],
+  "abba": [
+   "Scotland the Brave",
+   "Londonderry Air"
+  ],
+  "series-us": [
+   "The Heirs"
+  ],
+  "sports": [
+   "Art",
+   "Sport aérien"
+  ]
+ },
+ "ajouter": {},
+ "facile": {
+  "pays": [
+   "France",
+   "Allemagne",
+   "Espagne",
+   "Italie",
+   "États-Unis",
+   "Chine",
+   "Japon",
+   "Royaume-Uni",
+   "Belgique",
+   "Suisse",
+   "Portugal",
+   "Brésil",
+   "Canada",
+   "Russie",
+   "Maroc",
+   "Algérie",
+   "Égypte"
+  ],
+  "departements": [
+   "Gironde",
+   "Bouches-du-Rhône",
+   "Nord",
+   "Rhône",
+   "Var",
+   "Alpes-Maritimes",
+   "Finistère",
+   "Loire",
+   "Isère",
+   "Ain",
+   "Hérault",
+   "Seine-Saint-Denis"
+  ],
+  "elements": [
+   "Hydrogène",
+   "Oxygène",
+   "Carbone",
+   "Or",
+   "Fer",
+   "Argent",
+   "Cuivre",
+   "Hélium",
+   "Azote"
+  ],
+  "capitales": [
+   "Paris",
+   "Londres",
+   "Madrid",
+   "Rome",
+   "Berlin",
+   "Tokyo",
+   "Bruxelles",
+   "Lisbonne",
+   "Moscou",
+   "Pékin",
+   "Washington",
+   "Ottawa",
+   "Alger",
+   "Rabat"
+  ]
+ }
+}
